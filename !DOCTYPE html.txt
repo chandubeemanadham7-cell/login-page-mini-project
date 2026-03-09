@@ -1,0 +1,23 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Form</title>
+<link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+<form >
+    <h1>Login form</h1>
+    <div class="login">
+    <label for = "Username"> </label>
+    <input type="text" placeholder = "Enter Username">
+    <br>
+    <lable for ="password"></lable>
+    <input type ="password" placeholder="Enter password"></div>
+</form>
+<section>
+    <button>Login</button>
+</section>
+</body>
+</html>
